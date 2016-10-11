@@ -60,3 +60,4 @@ Recorded for old boxes and natural nests. New boxes were an experiment in differ
 * **QuadVeg**: (will not use)
 * **QuadVegDead**: (will not use)
 * **COMMENTS**: (will not use)
+* **NestDomeCover**: For natural nests only. Photo taken from the centre of the nest bowl facing upward. % of cover (dead, alive, anything blocking the sun).
