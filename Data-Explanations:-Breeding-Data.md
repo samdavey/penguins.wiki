@@ -1,3 +1,4 @@
+# BoxBreedingData_Visit
 Observations are taken fortnightly.
 * **Date**: Date of observation
 * **Day**: Day of date of observation
@@ -25,3 +26,14 @@ Observations are taken fortnightly.
 * **MassChick1**: Weight of chick in grams
 * **IDChick2**: (Nest boxes only) Microchip number
 * **MassChick2**: Weight of chick in grams
+
+# BoxUseSummary
+* **Year**: Breeding year
+* **NestID**: Nest ID
+* **NestingActivity**: Evidence of nesting
+* **BreedingActivity**: Evidence of breeding
+* **MoultingActivity**: Evidence of Moulting
+* **NestAttempt**: Either nesting or breeding activity was observed
+
+# BoxBreedingData_YEARLY Summary
+Not required - this is a summary of the VISIT data
