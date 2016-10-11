@@ -61,3 +61,36 @@ Recorded for old boxes and natural nests. New boxes were an experiment in differ
 * **QuadVegDead**: (will not use)
 * **COMMENTS**: (will not use)
 * **NestDomeCover**: For natural nests only. Photo taken from the centre of the nest bowl facing upward. % of cover (dead, alive, anything blocking the sun).
+
+# ANNUAL
+* **NestYearID**: 
+* **NestID**: Nest id
+* **YEAR**: breeding year
+* **GroundCover**: Photo taken in Autumn before rain, downward covering 3x4m area centred on nest. Precise % measurement based on % of green pixels.
+* **DATE**: 
+* **DAY**: 
+* **MONTH**: 
+* **SPECIES**: Species of vegetation (predominant) around the nest
+* **TET**: Presence of Tetragonia
+* **RHAG**: Presence of Rhagodia
+* **TET_RHAG**: Presence of both Tetragonia and Rhagodia
+* **ACAC**: Presence of Acacia
+* **TET_ACAC**: Presence of both Tetragodia and Acacia
+* **RHAG_ACAC**: Presence of both Rhagodia and Acacia
+* **TET_RHAG_ACAC**: Presence of all of the above
+* **OTHER**: Predominantly another species of plant is the main cover for the nest
+* **DISCRETE**: YES: a standalone bush, NO: part of mass of vegetation
+* **ExternalHeight**: Dimension of the bush covering the nest (mm)
+* **ExternalLength**: Dimension of the bush covering the nest
+* **ExternalWidth**: Dimension of the bush covering the nest
+* **InternalHeight**: Dimension of the nest bottom to the internal dome of the bush
+* **InternalWidth**: 
+* **InternalLength**: 
+* **WALL**: Thichness of vegetation in mm from the top of rht bush to the top of the nest dome
+* **EntranceBearing**: Compass reading
+* **EntranceDirection**: (not use)
+* **EntranceHeight**: mm height of the entrance hole into the bush
+* **EntranceWidth**: mm width of the entrance to the bush
+* **EntranceLength**: mm from entrance of bush to the start of the cup/burrow
+* **DistanceNeighbour**: metres to the nearest active nest
+* **COMMENT**: (not use)
