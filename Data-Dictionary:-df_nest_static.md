@@ -1,0 +1,5 @@
+# Calculated fields
+* **`box_vol_L`**: Calculated as `internal_length_mm * internal_width_mm * internal_height_mm / 1000000` unless there is a missing internal measurement (as is the case with `NewBox`and `BuriedPlastic` nests), in which case the external measurements are used: `box_length_mm * box_width_mm * box_height_mm / 1000000`. `Control` and `Natural` nests do not have internal or external measurements (see experiment design) and will have a `NaN` (Not a Number) value.
+* **`box_area_cm2`**: Calculated as `internal_length_mm * internal_width_mm / 100` unless there is a missing internal measurement (as is the case with `NewBox`and `BuriedPlastic` nests), in which case the external measurements are used: `box_length_mm * box_width_mm / 100`. `Control` and `Natural` nests do not have internal or external measurements (see experiment design) and will have a `NaN` (Not a Number) value.
+# Fields retained from raw data
+* All other fields
