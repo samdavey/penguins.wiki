@@ -32,14 +32,13 @@
 * **YEAR**: Year / breeding year
 * **GroundCover**: % of green ground covered, expressed as a decimal 0-1 (e.g. 0.50). Measured by taking a photo from a 5m pole, giving a 3-4m area around the nest. The % of green in the photo is the ground cover %.
 
-# BoxData_SEAS(onal)
+# NestCharacteristic-Seasonal
 Recorded for old boxes and natural nests. New boxes were an experiment in different building methods and their effect on box temperature. These will be excluded from the 
-* **NestID**: 
-* **BoxSeasYear**: 
-* **DATE**: 
-* **DATE**: 
-* **MONTH**: 
-* **YEAR**: 
+* **Type**: Nest type: BOX, CONTROL, NEST
+* **NestID**: unique Nest ID number
+* **BoxSeasYear**: A unique record key **prob not used**
+* **DATE**: Date that the observation was taken
+* **YEAR**: Year of the observation
 * **SEASON**: SPRING, SUMMER, AUTUMN, WINTER
 * **BoxCoverTotal**: % of vegetation coverage of the box lid itself. Based on the Braun-Blanquet classification
  * 0: 0% cover
@@ -60,7 +59,7 @@ Recorded for old boxes and natural nests. New boxes were an experiment in differ
 * **QuadVeg**: (will not use)
 * **QuadVegDead**: (will not use)
 * **COMMENTS**: (will not use)
-* **NestDomeCover**: For natural nests only. Photo taken from the centre of the nest bowl facing upward. % of cover (dead, alive, anything blocking the sun).
+* **NestDomeCover**: For natural nests only. Photo taken from the centre of the nest bowl facing upward. % of cover (dead, alive, anything blocking the sun). **Not in the data file???**
 
 # ANNUAL
 * **NestYearID**: 
